@@ -1,3 +1,7 @@
+# Scrum Master
+## Helene Willits
+
+
 # Meeting 1 : Tues Week 4
 
 ## Members

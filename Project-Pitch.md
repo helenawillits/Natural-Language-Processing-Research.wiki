@@ -1,5 +1,3 @@
-# Project Pitch
-
 Our team plans to develop an educational notebook on Natural Language Processing and its roots in Machine Learning and Data Analysis. We will provide a set of Jupyter Notebooks that are easy to follow and provide a complete picture of what Natural Language Processing is, how to implement it, and how it is used in the real world. Additionally, we plan to make the notebooks interactive by providing examples the user can run as well as creating exercises and mini projects for the user to complete on their own.
 
 ## Specific Aims

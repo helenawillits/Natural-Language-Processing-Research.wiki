@@ -5,9 +5,9 @@
 # Meeting 1 : Tues Week 4
 
 ## Members
-Helene Willits
-Shaina Bagri
-Rachel Castellino
+- Helene Willits
+- Shaina Bagri
+- Rachel Castellino
 
 ## Minutes
 1. Review deliverables that are due this week
